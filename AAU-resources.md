@@ -1,5 +1,3 @@
-# AAU resources
-
 Here I'll be collecting assets to be used with AAU. For now it's just my files so if you want to add some  of yours - feel free to post in [/aa2g/](https://boards.4chan.org/vg/aa2g)
 
 ## Sets
