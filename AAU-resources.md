@@ -7,6 +7,7 @@ Here I'll be collecting assets to be used with AAU. For now it's just my files s
 * [POV shota faces fix](https://mega.nz/#F!lIc0HYJR!pjOHPG0YZz9zyvrAU0lK2A)
  * without it any male faces based on face1(shota face) won't disappear properly when you go into the POV mode.
  * extract in your AA2_MAKE\data\sets
+ * is already a part of HEXAOC v3.5
 
 ## Overrides
 (extract these in your AA2_MAKE\data\override)
