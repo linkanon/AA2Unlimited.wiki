@@ -8,6 +8,13 @@ Here I'll be collecting assets to be used with AAU. For now it's just my files s
  * without it any male faces based on face1(shota face) won't disappear properly when you go into the POV mode.
  * extract in your AA2_MAKE\data\sets
  * is already a part of HEXAOC v3.5
+* [Play Poses Crash fix](https://mega.nz/#F!xJ90lJZb!Z3EmbIMix3uCHYNgEak7IQ)
+ * There are a few poses in the main game that freeze the game if you cycle through them with the poser. This fixes that.
+ * extract in your AA2_PLAY\data\sets
+* [Props Skeletons](https://mega.nz/#F!1Ul01QTK!7XZhSSX3j-XEYUTmEnzAfQ)
+ * Skeletons used by the poser. You have to manually add your props to see them ingame.
+ * This set is to be used as a base for other props sets.
+ * extract in your AA2_MAKE\data\sets
 
 ## Overrides
 (extract these in your AA2_MAKE\data\override)
