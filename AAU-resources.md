@@ -15,6 +15,9 @@ Here I'll be collecting assets to be used with AAU. For now it's just my files s
  * Skeletons used by the poser. You have to manually add your props to see them ingame.
  * This set is to be used as a base for other props sets.
  * extract in your AA2_MAKE\data\sets
+* [Props: USA Guns](https://mega.nz/#F!1Ul01QTK!7XZhSSX3j-XEYUTmEnzAfQ)
+ * Contains an assortment of WW2 guns used by the USA.
+ * extract in your AA2_MAKE\data\sets
 
 ## Overrides
 (extract these in your AA2_MAKE\data\override)
