@@ -23,6 +23,10 @@ Here I'll be collecting assets to be used with AAU. For now it's just my files s
   - Contains an assortment of WW2 guns used by the USA.
   - extract in your AA2_MAKE\data\sets
 
+* [Props: Double dildo](https://mega.nz/#F!oEtXjCJS!l-Y15fxd4qklH0N5C6kJaA)
+  - Contains a double dildo.
+  - extract in your AA2_MAKE\data\sets
+
 ## Overrides
 (extract these in your AA2_MAKE\data\override)
 * [Thicker Thighs and Ass bodies](https://mega.nz/#F!dIFVAaSJ!PdvAjWMVg232JZ1BTGJzJQ) 
