@@ -29,4 +29,5 @@ Here I'll be collecting assets to be used with AAU. For now it's just my files s
 
 ## Overrides
 (extract these in your AA2_MAKE\data\override)
-* [Thicker Thighs and Ass bodies](https://mega.nz/#F!dIFVAaSJ!PdvAjWMVg232JZ1BTGJzJQ) 
+* [Thicker Thighs and Ass bodies (obsoleted by Body Sliders)](https://mega.nz/#F!dIFVAaSJ!PdvAjWMVg232JZ1BTGJzJQ) 
+* [Horns Mega Pack by 2chan anonymous](https://mega.nz/#!AJFRGQRL!QquYJepWNzJ0q_G3N7xc16w8gGNThNY3H3kw-SJkl9E)
