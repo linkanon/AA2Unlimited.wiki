@@ -31,6 +31,15 @@ Here I'll be collecting assets to be used with AAU. For now it's just my files s
   - Contains various food items.
   - extract in your AA2_MAKE\data\sets
 
+* [Props: Lewd Set Vol1](https://mega.nz/#!q143TAIR!_34N8JKEjw7HGMkw-8U1vdzcxeA7ng11GFWH8aWH9Z8)
+  - This set contains:        
+    - pink buttplug (inserted, following animation)
+    - pink buttplug (free, standard prop)
+    - plain band-aid (applied <you know where>, following animation)
+    - plain band-aid (free, standard prop)
+    - Japanese lube bottle (free, standard prop)
+  - extract in your AA2_MAKE\data\sets
+
 ## Overrides
 (extract these in your AA2_MAKE\data\override)
 * [Thicker Thighs and Ass bodies (obsoleted by Body Sliders)](https://mega.nz/#F!dIFVAaSJ!PdvAjWMVg232JZ1BTGJzJQ) 
