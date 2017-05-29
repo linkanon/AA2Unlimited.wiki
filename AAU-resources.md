@@ -14,6 +14,9 @@ Here I'll be collecting assets to be used with AAU. For now it's just my files s
   - There are a few poses in the main game that freeze the game if you cycle through them with the poser. This fixes that.
   - extract in your AA2_PLAY\data\sets
 
+## Props
+Props porting guide can be found [here](http://imgur.com/0QRQhfU)
+
 * [Props Skeletons](https://mega.nz/#F!1Ul01QTK!7XZhSSX3j-XEYUTmEnzAfQ)
   - Skeletons used by the poser. You have to manually add your props to see them ingame.
   - This set is to be used as a base for other props sets.
