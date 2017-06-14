@@ -43,6 +43,11 @@ Props porting guide can be found [here](http://imgur.com/0QRQhfU)
     - Japanese lube bottle (free, standard prop)
   - extract in your AA2_MAKE\data\sets
 
+* [Props: Male Genital Penis for Females](https://mega.nz/#F!dUk1ERSK!jUqqrEw2S6-mKKxsy1kpwA)
+  - port of the male penis to be used in the AAU Poser or as override for futas
+  - uses the dick controls and has bones that can be moved and shaped however you want
+  - extract in your AA2_MAKE\data\sets
+
 ## Overrides
 (extract these in your AA2_MAKE\data\override)
 * [Thicker Thighs and Ass bodies (obsoleted by Body Sliders)](https://mega.nz/#F!dIFVAaSJ!PdvAjWMVg232JZ1BTGJzJQ) 
