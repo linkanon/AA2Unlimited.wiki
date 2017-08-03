@@ -49,7 +49,7 @@ Props porting guide can be found [here](http://imgur.com/0QRQhfU)
   - extract in your AA2_MAKE\data\sets
 
 * [Props collection](https://mega.nz/#F!oEtXjCJS!l-Y15fxd4qklH0N5C6kJaA!JEVgTZQS)
-  - An anon is upkeeping an All-In-One props collection. Same instructions as always.
+  - An anon is upkeeping an All-In-One props collection with fixes where appropriate. Same instructions as always.
 
 ## Overrides
 (extract these in your AA2_MAKE\data\override)
