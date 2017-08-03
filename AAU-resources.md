@@ -48,6 +48,9 @@ Props porting guide can be found [here](http://imgur.com/0QRQhfU)
   - uses the dick controls and has bones that can be moved and shaped however you want
   - extract in your AA2_MAKE\data\sets
 
+* [Props collection](https://mega.nz/#F!oEtXjCJS!l-Y15fxd4qklH0N5C6kJaA!JEVgTZQS)
+  - An anon is upkeeping an All-In-One props collection. Same instructions as always.
+
 ## Overrides
 (extract these in your AA2_MAKE\data\override)
 * [Thicker Thighs and Ass bodies (obsoleted by Body Sliders)](https://mega.nz/#F!dIFVAaSJ!PdvAjWMVg232JZ1BTGJzJQ) 
