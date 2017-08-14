@@ -53,5 +53,5 @@ Props porting guide can be found [here](http://imgur.com/0QRQhfU)
 
 ## Overrides
 (extract these in your AA2_MAKE\data\override)
-* [Thicker Thighs and Ass bodies (obsoleted by Body Sliders)](https://mega.nz/#F!dIFVAaSJ!PdvAjWMVg232JZ1BTGJzJQ) 
 * [Horns Mega Pack by 2chan anonymous](https://mega.nz/#!AJFRGQRL!QquYJepWNzJ0q_G3N7xc16w8gGNThNY3H3kw-SJkl9E)
+* [Thicker Thighs and Ass bodies (obsoleted by Body Sliders)](https://mega.nz/#F!dIFVAaSJ!PdvAjWMVg232JZ1BTGJzJQ) 
